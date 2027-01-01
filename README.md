@@ -1,5 +1,5 @@
 # visNetwork-demo
-Demo of real-world applications of the visNetwork package to outbreak investigations
+Demos real-world applications for the visNetwork package to infectious disease contact investigations
  - PDF = presentation of project development and use cases
  - HTML = example diagram outputs 
  - demo_visNetwork_public.R = standalone working demo using visNetwork to map a network of sexual contacts (requires demo_visNetwork...csv files and outputs demo_visNetwork_output.html)
